@@ -1,0 +1,16 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Colloscope backend server",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "TimeoThms",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "ics": "^3.8.1",
+    "sqlite3": "^5.1.7"
+  }
+}
